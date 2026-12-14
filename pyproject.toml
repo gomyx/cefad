@@ -1,0 +1,4 @@
+[project]
+name = "cefad"
+version = "0.1.0"
+description = "cefad - oklch convert for color values, in Python"
